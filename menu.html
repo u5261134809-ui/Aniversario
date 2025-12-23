@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú de Aniversario</title>
+<style>
+body {
+font-family: 'Arial', sans-serif;
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-color: #FCE4EC; /* Rosa Claro */
+color: #E91E63; /* Color de Título (Rosa Intenso) */
+}
+
+h1 {
+font-size: 3em;
+margin-bottom: 40px;
+color: white; /* Título en blanco */
+text-shadow: 2px 2px 4px #000000;
+}
+
+.menu-grid {
+display: grid;
+grid-template-columns: 1fr 1fr; /* Dos columnas */
+gap: 20px;
+max-width: 600px;
+width: 90%;
+padding: 20px;
+}
+
+.menu-item {
+background-color: #E91E63; /* Rosa Intenso para los cuadrados */
+color: white;
+border-radius: 15px;
+padding: 30px;
+text-align: center;
+font-size: 1.5em;
+font-weight: bold;
+text-decoration: none;
+cursor: pointer;
+transition: transform 0.3s, background-color 0.3s;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 150px; /* Para que sean cuadrados */
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-item:hover {
+transform: scale(1.05);
+background-color: #C2185B; /* Tono más oscuro al pasar el ratón */
+}
+
+@media (max-width: 600px) {
+.menu-grid {
+grid-template-columns: 1fr; /* Una columna en móvil */
+max-width: 90%;
+}
+.menu-item {
+height: 100px;
+}
+h1 {
+font-size: 2em;
+}
+}
+</style>
+</head>
+<body>
+<h1>¡Bienvenida al Menú de Sorpresas!</h1>
+
+<div class="menu-grid">
+<a href="24diciembre.html" class="menu-item">1. 24 de diciembre</a>
+<a href="regalo.html" class="menu-item">2. Regalo</a>
+<a href="recuerdos.html" class="menu-item">3. Recuerdos</a>
+<a href="carta.html" class="menu-item">4. Carta</a>
+</div>
+</body>
+</html>
+

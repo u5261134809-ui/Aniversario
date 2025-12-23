@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta</title>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FCE4EC; /* Rosa Claro */
+    color: #4A148C; /* Morado Oscuro */
+    text-align: center;
+    position: relative; 
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.title-group {
+    margin-bottom: 30px;
+    padding-top: 20px;
+}
+
+h1 {
+    font-size: 3em;
+    color: #E91E63; /* Rosa Intenso */
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.5em;
+    color: #880E4F; /* Morado Oscuro Secundario */
+    margin-top: 0;
+}
+
+/* Foto central: TAMAÑO y centrado - AHORA MÁS GRANDE */
+.center-image {
+    display: block; 
+    margin: 30px auto; /* Centra la imagen horizontalmente y añade margen vertical */
+    width: 90%; /* *** CAMBIADO: Ocupa el 90% del ancho *** */
+    max-width: 700px; /* Nuevo límite máximo */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo para la Dedicatoria */
+.dedicatoria {
+    margin-top: 30px; 
+    margin-bottom: 50px; 
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #4A148C; 
+    max-width: 80%; 
+    font-style: italic;
+    text-align: center;
+    margin-left: auto; 
+    margin-right: auto;
+}
+
+.back-button {
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    background-color: #880E4F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.back-button:hover {
+    background-color: #5D0835;
+}
+
+@media (max-width: 768px) {
+    /* En móviles, aseguramos que ocupe todo el ancho */
+    .center-image { width: 90%; max-width: none; } 
+    .dedicatoria { font-size: 1.1em; max-width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="title-group">
+<h1>¡Sorpresa!</h1> 
+<h2>Lee con atención mi vida</h2>
+</div>
+
+<img src="cartamya.png" alt="Imagen central de la carta" class="center-image">
+
+<p class="dedicatoria">
+    **Para mi amor:**
+    <br>
+    Un pequeño recordatorio de que tu sonrisa es mi mejor regalo.
+    <br>
+    ¡Feliz Aniversario! Con todo mi cariño.
+</p>
+
+<a href="menu.html" class="back-button">← Volver al Menú</a>
+</div>
+</body>
+</html>

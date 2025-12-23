@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso a la Sorpresa</title>
+<style>
+body {
+font-family: 'Arial', sans-serif;
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+background-color: #FCE4EC; /* Rosa Claro */
+color: white; /* Letras Blancas */
+transition: opacity 0.5s ease-in-out;
+}
+
+.content {
+padding: 40px;
+background: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para que destaquen las letras */
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+font-size: 2.5em;
+margin-bottom: 20px;
+text-shadow: 1px 1px 2px #000;
+}
+
+input[type="password"] {
+padding: 12px;
+font-size: 1.2em;
+border: none;
+border-radius: 8px;
+text-align: center;
+margin-bottom: 15px;
+background: rgba(255, 255, 255, 0.9);
+color: #333;
+width: 80%;
+max-width: 300px;
+}
+
+button {
+padding: 12px 30px;
+font-size: 1.2em;
+background-color: #E91E63; /* Rojo/Rosa Intenso para el botón */
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+button:hover {
+background-color: #C2185B;
+}
+
+#message {
+margin-top: 15px;
+font-size: 1.1em;
+}
+</style>
+</head>
+<body>
+<div class="content">
+<h1>🔐 ¡Bienvenida!</h1>
+<p>Introduce la clave secreta para continuar:</p>
+<input type="password" id="password" placeholder="Clave de acceso...">
+<button onclick="checkPassword()">Entrar</button>
+<p id="message"></p>
+</div>
+
+<script>
+function checkPassword() {
+const input = document.getElementById('password').value;
+const message = document.getElementById('message');
+const correctPassword = "241224";
+
+if (input === correctPassword) {
+message.style.color = 'lightgreen';
+message.textContent = "¡Acceso concedido! Preparando la sorpresa...";
+setTimeout(() => {
+window.location.href = "menu.html"; // Redirige a la página del menú
+}, 1000);
+
+} else {
+message.style.color = '#FF5252';
+message.textContent = "Clave incorrecta. ¡Inténtalo de nuevo!";
+}
+}
+document.getElementById('password').addEventListener('keypress', function(e) {
+if (e.key === 'Enter') {
+checkPassword();
+}
+});
+</script>
+</body>
+</html>
+

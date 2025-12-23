@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recuerdos</title>
+<style>
+body {
+font-family: 'Arial', sans-serif;
+margin: 0;
+padding: 0;
+background-color: #FCE4EC; /* Rosa Claro */
+color: #4A148C; /* Morado Oscuro */
+text-align: center;
+}
+
+.container {
+max-width: 900px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+.title-group {
+margin-bottom: 30px;
+}
+
+h1 {
+font-size: 3em;
+color: #E91E63; /* Rosa Intenso */
+margin-bottom: 5px;
+}
+
+h2 {
+font-size: 1.5em;
+color: #880E4F; /* Morado Oscuro Secundario */
+margin-top: 0;
+}
+
+/* Contenedor del contenido principal (Cuadro Blanco) */
+.content-box {
+background-color: white;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+padding: 60px 40px; /* Aumentamos el padding para el botón */
+min-height: 400px;
+
+/* Flexbox para centrar el contenido (texto y botón) */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+/* Estilo para el botón del vídeo */
+.video-button {
+display: inline-block;
+margin-top: 20px;
+padding: 15px 30px;
+font-size: 1.2em;
+font-weight: bold;
+background-color: #E91E63; /* Rosa Intenso */
+color: white;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+text-decoration: none;
+transition: background-color 0.3s, transform 0.2s;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.video-button:hover {
+background-color: #C2185B;
+transform: translateY(-2px);
+}
+
+.back-button {
+margin-top: 30px;
+padding: 12px 25px;
+font-size: 1.1em;
+background-color: #880E4F;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+text-decoration: none;
+transition: background-color 0.3s;
+display: inline-block;
+}
+
+.back-button:hover {
+background-color: #5D0835;
+}
+
+@media (max-width: 768px) {
+.content-box { padding: 40px 20px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="title-group">
+<h1>3. Recuerdos 🎞️</h1>
+<h2>Nuestra Historia</h2>
+</div>
+
+<div class="content-box">
+
+<p style="font-size: 1.3em; color: #880E4F; margin-bottom: 30px;">
+¡Pulsa el botón para ver nuestro recuerdo especial!
+</p>
+
+<a
+href="https://youtube.com/shorts/tEuEWm23y7w?si=ECIPXXEf__Jf_Ke7"
+target="_blank"
+class="video-button">
+▶️ Ver Nuestro Vídeo
+</a>
+
+<p style="font-size: 0.9em; color: #880E4F; margin-top: 30px;">
+(Se abrirá en una pestaña nueva)
+</p>
+
+</div>
+
+<a href="menu.html" class="back-button">← Volver al Menú</a>
+</div>
+</body>
+</html>
+

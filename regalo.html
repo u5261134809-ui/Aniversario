@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Regalo</title>
+<style>
+body {
+font-family: 'Arial', sans-serif;
+margin: 0;
+padding: 0;
+background-color: #FCE4EC; /* Rosa Claro */
+color: #4A148C; /* Morado Oscuro */
+text-align: center;
+}
+
+.container {
+max-width: 900px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+.title-group {
+margin-bottom: 30px;
+}
+
+h1 {
+font-size: 3em;
+color: #E91E63; /* Rosa Intenso */
+margin-bottom: 5px;
+}
+
+h2 {
+font-size: 1.5em;
+color: #880E4F; /* Morado Oscuro Secundario */
+margin-top: 0;
+}
+
+/* Estilos del Contenedor Principal del Regalo (Cuadro Blanco) */
+.regalo-box {
+background-color: white;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+min-height: 650px;
+
+/* --- SOLUCIÓN FLEXBOX PARA CENTRADO VERTICAL Y HORIZONTAL --- */
+display: flex;
+flex-direction: column;
+justify-content: center; /* Centrado Vertical */
+align-items: center; /* Centrado Horizontal */
+padding: 0; /* Aseguramos que el centrado sea exacto */
+position: relative; /* Lo mantenemos por las fotos laterales */
+}
+
+/* Foto central: TAMAÑO Y LIMPIEZA DE MARGENES */
+.center-image {
+width: 50%; /* O el valor que pusiste para reducirla */
+max-width: 350px; /* Ancho máximo */
+height: auto;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+/* Quitamos todos los márgenes manuales, Flexbox hace el trabajo */
+margin: 0;
+}
+
+/* Posicionamiento de las fotos pequeñas (deben usar posición absoluta para no interferir con Flexbox) */
+.side-image {
+position: absolute;
+width: 150px;
+height: 150px;
+object-fit: cover;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+transform: rotate(var(--rotation, 0deg));
+transition: transform 0.3s;
+/* Las fotos laterales no se ven afectadas por el centrado Flexbox gracias a 'absolute' */
+}
+
+.side-image:hover {
+transform: scale(1.1) rotate(var(--rotation, 0deg));
+z-index: 10;
+}
+
+/* Ubicaciones específicas de cada foto lateral */
+#img1 { top: 80px; left: 50px; --rotation: -10deg; }
+#img2 { top: 200px; right: 80px; --rotation: 15deg; }
+#img3 { bottom: 100px; left: 30px; --rotation: 5deg; }
+#img4 { bottom: 50px; right: 50px; --rotation: -8deg; }
+
+.back-button {
+margin-top: 30px;
+padding: 12px 25px;
+font-size: 1.1em;
+background-color: #880E4F;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+text-decoration: none;
+transition: background-color 0.3s;
+display: inline-block;
+}
+
+.back-button:hover {
+background-color: #5D0835;
+}
+
+@media (max-width: 768px) {
+.regalo-box { min-height: 500px; }
+.side-image { display: none; }
+.center-image { width: 90%; max-width: none; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="title-group">
+<h1>Tulipanes</h1>
+<h2>Tus flores favoritas</h2>
+</div>
+
+<div class="regalo-box">
+
+<img src="tulipanes_central.jpg" alt="Tulipanes en el centro" class="center-image">
+
+<img src="tulipan1.jpg" alt="Tulipán lateral 1" class="side-image" id="img1">
+<img src="tulipan2.jpg" alt="Tulipán lateral 2" class="side-image" id="img2">
+<img src="tulipan3.jpg" alt="Tulipán lateral 3" class="side-image" id="img3">
+<img src="tulipan4.jpg" alt="Tulipán lateral 4" class="side-image" id="img4">
+
+</div>
+
+<a href="menu.html" class="back-button">← Volver al Menú</a>
+</div>
+</body>
+</html>
+
